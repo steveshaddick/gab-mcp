@@ -1,6 +1,6 @@
 # Open Threads
 
-> Living file. Updated through **Session 38** (Sessions 13 and 25 have no transcript). When a thread closes, move it to **Resolved** with the session it closed in.
+> Living file. Updated through **Session 39** (Sessions 13 and 25 have no transcript). When a thread closes, move it to **Resolved** with the session it closed in.
 
 ## Active
 
@@ -10,8 +10,8 @@ Hired by **Idrissa Caramorte** of the Cognoscenti Esoterica — the group that o
 ### ⚔️ Sister Halda Thorne — round 3?
 She ambushed the party in the Underdark and was stripped a second time [S32]. She's sworn to stop them from taking cursed artifacts and wants revenge on Hairy. Left alive and humiliated, she will be back. The Sisters of the Vale are also still hunting the party [S15].
 
-### 💎 The Shard of Xeluan — the big new job
-Constantori spilled this in S37 before delivery: his favorite former owner was **Lady Meredith Hallowbrand**, Lord Hallowbrand's grandmother, who died wearing the **Shard of Xeluan** as a pendant specifically to keep it from her grandson. The Shard is an abyssal pendant that **feeds the demon Kale Vore, the Veiled Maw** on the misery it inflicts on its wielders and their enemies. **Lord Hallowbrand is already financing an expedition to retrieve it** — the party plans to beat him to it. Target: **Lady Meredith's crypt beneath the Hallowbrand Family Chapel near Waterdeep.** [S37]
+### 💎 The Shard of Xeluan — pendant in Lady Meredith's coffin
+From Constantori [S37]: Lady Meredith Hallowbrand died wearing the **Shard of Xeluan** as a pendant specifically to keep it from her grandson. The Shard is an abyssal pendant that **feeds the demon Kale Vore, the Veiled Maw** on the misery it inflicts on its wielders and their enemies. **S39:** party reached the **Hallowbrand Family Chapel at Rasolantar** a day ahead of Hallowbrand's expedition, barred the doors from inside, killed the Captain + five bandit guards, captured a **letter from "Lord Halibrand"** confirming the pendant and the plan, and descended into the crypt. Current state: through the antechamber, through a webbed first chamber (one spider still loose), **the humanoid body in the webs is unreached**, the three animal-carved pillars (snake / moth / bear) are unsolved, and "Warren Thorne releases the stare" ⚠️ is the leftover riddle. **Hallowbrand's expedition and an orc shaman with a red-jeweled staff are expected within a couple of days.**
 
 ### 👁️ The Halda–Mabel reveal — leverage pending
 **DM confirmed in the S38 recap that Mabel's daughter is named Halda** — Mabel "Axles" Thorne is **Sister Halda Thorne's mother** [S38]. Mabel treats her daughter as dead and calls the Sisters of the Vale "cultist fanatics," and in S38 she gifted Hairy a granite cube free and called him a friend. Mabel does NOT know the party has personally stripped her daughter twice and burned down a ward in Waterdeep. Baron is explicitly banking this as emotional ammunition against Sister Halda. ⚠️ What happens the day Mabel finds out, and whether Halda knows her mother is alive and well in Westbridge, are both open.
@@ -33,6 +33,33 @@ A Red Larch rock gnome tinkerer admired the workmanship on Elix's dented steam r
 
 ### 📝 DM drift from the PR #11 canonical spellings [S38]
 PR #11 (Nov 17) locked the family / shard / Mabel-surname / demon spellings. In S38 the DM reverted: "Halibrand" / "Zeluin" / "Mabel Axels Thorne" / "Kael Vor, the Veiled Maul." Archive is still tracking the PR #11 canonical (**Hallowbrand / Xeluan / Mabel "Axles" Thorne / Kale Vore, the Veiled Maw**) with the drift captured in `glossary.md`. ⚠️ Worth raising with the DM at the next table so the archive and his notes lock to one spelling each.
+
+### 🌀 "Warren Thorne releases the stare" [S39]
+Charcoal rubbing of the thorn-slab carving (Fic carrying). DM-spelled "Warren Thorne releases the stare" ⚠️ — probably "Worn Thorn releases the stair." Served as instructions for the thumb-lever that opened the chapel's stair-down slab. Possibly reusable for a deeper door; possibly a full-session riddle.
+
+### 🐍🪰🐻 The three pillars in the antechamber [S39]
+Three ornate stone pillars in the crypt antechamber: left snake, middle moth, right bear-that-looks-elephant-ish. "Multiple tons of stone," no obvious mechanism. Presumed gate or key for the deeper tomb. Unsolved.
+
+### 🧠 The orc shaman with the red-jeweled staff [S39]
+Expected at the chapel within a couple of days to collaborate with Hallowbrand on the Shard. Hallowbrand's letter says to indulge him "until business is concluded." **Tordrug recognizes the description from his own youth** — the same orc once killed a whole school of wizards. ⚠️ Open: what the Shard means to him, whether he knows the party is here, and how Tordrug plans to handle him.
+
+### 💙 The blue bugbear drug [S39]
+Hallowbrand sells a glowing blue drug made from bugbears and grew rich on it. The prisoner gestured at Hairy. ⚠️ Open: what the drug does, who buys it, where it's processed, and the direct implication for Hairy's revenge arc.
+
+### 🕷️ The third spider [S39]
+Repeatedly singed, scuttled up the ceiling and vanished into a hole above the webbed chamber. Still loose somewhere above when the session cut.
+
+### 🧍 The unreached humanoid body in the webs [S39]
+Deep in the webbed chamber, past the spider corpses. Not yet identified. Possibly part of the previous Hallowbrand expedition the party is trying to beat, possibly older. Unresolved.
+
+### 🧑‍⚖️ The surrendered bandit tied in the crypt [S39]
+Waterdeep homeless failed beggar the Captain roped in. Party left him tied up and alive in the antechamber corner. ⚠️ Open: Hallowbrand's expedition / the orc shaman may find him alive and talking when they arrive.
+
+### 🚪 The chapel doors barred from the inside [S39]
+Party barred the chapel's big wooden doors shut from inside before going down. Hallowbrand's expedition and the incoming orc shaman will either smash them, pick them, or find a back way in. ⚠️ Open timing pressure.
+
+### 📝 DM drift from the PR #11 canonical spellings — ongoing
+S39 drift: Lord **Hallowbrand** → "Halibrand" (dominant; including inside the captured letter) / "Halo brand" / "Halibrands." Also **Rasolantar** (new canonical from DM) rather than my S38 "Raslantar" — archive now uses **Rasolantar**. Still: **Xeluan / Mabel "Axles" Thorne / Kale Vore / Veiled Maw** canonical per PR #11; appeared only in the recap this session and drifted again. Captured drift in `glossary.md`. ⚠️ Still worth locking with the DM at the table.
 
 ### 🏚️ Buying a Waterdeep base
 Party is discussing property in Waterdeep (the Delphi Mansion / old church quarter / the burnt-out South Ward) as a crew base — complicated by the fact that they are the ones who burned the South Ward [S37]. Open.
@@ -59,8 +86,8 @@ Three big ones, all from the one-way telepathic link PQNine now has:
 - She is **secretly funding an orphanage with Cognoscenti / guild money** ⚠️.
 Collectively this reshapes who Idrissa is (and whether 2,000 gp is a fair deal). The party doesn't yet know Constantori has told them any of this.
 
-### 🐻 Lord Hallowbrand — growing dossier
-Constantori confirmed his grandmother was **Lady Meredith Hallowbrand**; Hallowbrand himself was in Constantori's presence "when he was a young soldier"; Hallowbrand's current project is the Shard of Xeluan expedition [S36–S37]. The family name is settled as Hallowbrand (S36–S37 transcripts heard it as "Hallibrand"). Mabel "Axles" Thorne calls him "nasty" and refuses to discuss him further.
+### 🐻 Lord Hallowbrand — the dossier gets much worse
+**S39 reveal (prisoner + captured letter):** Hallowbrand is funding and growing rich on a **glowing blue drug made from bugbears** — the prisoner gestured at Hairy when he said it. Hallowbrand is "indulging" an orc shaman (red-jeweled staff, incoming) to collaborate on recovering the Shard. The wilds he "tamed" years ago were burned for miles — **this is almost certainly why Hairy's family was slaughtered: his tribe was raw material for the drug trade** [S39]. He is Lady Meredith Hallowbrand's grandson and personally financing the Shard expedition [S36–S37]. Mabel "Axles" Thorne calls him "nasty." ⚠️ **DM still drifts to "Halibrand" in both dialogue and in the captured letter.** Archive uses the PR #11 canonical **Hallowbrand** everywhere.
 
 ### 📨 Jimmy Two Pouch — leaked, or coerced?
 Idrissa's gnome courier for her hire-letter to the party; the Sisters of the Vale (Sister Halda) intercepted the message instead. Idrissa concedes he may have been coerced rather than disloyal [S34]. ⚠️ Unresolved.

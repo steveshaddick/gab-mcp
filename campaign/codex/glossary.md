@@ -95,3 +95,22 @@ PQNine (continued): Kwadi, Squat me, Quietly, Tometer
 Fic (continued): Pick, Thick, Fake, Tag
 Tordrug (continued): Georgia, Torja, Tordrick, Poor drug, Bordrug
 Amphail (continued): Amp Vale, Amfel, Ant Pale (DM spelled it aloud: "AM-P-H-A-I-L")
+
+## Added S39
+
+**Corrected S38 spelling now canonical from DM:**
+Raslantar -> **Rasolantar** (DM's canonical spelling; my S38 "Raslantar" was wrong)
+
+**DM drift from PR #11 canonical continues in S39** (archive still uses the left-hand name):
+Hallowbrand: Halibrand, Halo brand, Halibrands (DM used Halibrand in the captured letter and in dialogue throughout)
+Xeluan: Zeluin (recap only - not re-named in S39)
+Mabel "Axles" Thorne: Mabel Axel's Thorne (recap only)
+Kale Vore, the Veiled Maw: (not mentioned in S39)
+
+**New names + variants from S39:**
+Warren Thorne releases the stare: "Worn Thorn releases the stair" (speech-to-text artifact - the inscription is probably the latter)
+Rasolantar: (DM canonical, see above)
+PQNine (continued): Quapi, Quatley, Swapi, Go upney
+Tordrug (continued): Tordrake, Tordrag, Hort Tordrag
+Fic (continued): Pic, Fictus, "thick terastro"
+Portcullis: parka list, four colours bars (DM once each)

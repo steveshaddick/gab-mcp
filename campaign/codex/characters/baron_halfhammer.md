@@ -59,3 +59,9 @@
 - Silently thought-crimed about killing the troll transport guards for their extra coin, then didn't.
 - Paid the Swinging Sword tab (**2 gp 5 sp** for all five rooms incl. stabling).
 - Ended the session with **inspiration**.
+
+
+## Session 39
+- Opened combat with **Hunter's Mark** + **Horde Breaker**, taking out two flanking bandits in one round — one died choking on his own blood [S39]. Took ~14 dmg across two Captain scimitar swings.
+- **Closed the portcullis with Tordrug and PQNine still inside** the spider chamber ("You told me to close it, dude").
+- Picked up 1 Potion of Healing from the bandit camp.

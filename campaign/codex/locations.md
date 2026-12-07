@@ -1,6 +1,6 @@
 # Locations
 
-> Living file. Updated through **Session 38**.
+> Living file. Updated through **Session 39**.
 
 ## Waterdeep & surroundings
 
@@ -99,8 +99,11 @@ Islands **suspended over a lake of fire**, linked by retractable bridges and a m
 - **The Long Road** — Main trade route between Westbridge and Waterdeep. Westbridge → Red Larch → Amphail → Waterdeep, "a couple of days" travel, well-patrolled, peaceful [S37].
 - **Red Larch** — Dusty quarry town of ~600 on the Long Road, built on a spring at a crossroads; named for the stand of red larch trees felled at founding; source of quarried granite and ore (Mabel "Axles" Thorne's old hauling route) [S37]. Known places (added [S38]): **The Swinging Sword** inn (5 sp/person incl. stabling); **Helver Tarnall's** road-supplies shop; **Maliko Stoneworks** (likely Mabel's old employer); the **Red Larch Quarry** itself (audible hammers before town is visible). Tordrug's academic career includes a thesis on "magic in Red Larch" [S38].
 - **Amphail** — Next town up the Long Road past Red Larch; **horse-breeding country supplying the Waterdeep country estates** [S37–S38]. Open paddocks and hayfields on the outskirts; stone-wall field boundaries. Fic's planned stop to upgrade / train Shadow Strider.
-- **Hallowbrand Family Chapel** (near Waterdeep) — Surface-level chapel of the Hallowbrand family. Entry point to Lady Meredith's crypt [S37].
-- **Lady Meredith's Crypt** — Beneath the Hallowbrand Family Chapel. Resting place of Lady Meredith Hallowbrand, who is buried wearing the Shard of Xeluan as a pendant. Target for the party; Lord Hallowbrand is already financing an expedition to retrieve the Shard [S37].
+- **Hallowbrand Family Chapel** (at Rasolantar near Waterdeep) — Surface chapel of the Hallowbrand family, with a sanctuary, altar, pews, and a thorn-carved stone slab in the floor on the right side. Entry point to Lady Meredith's crypt. Big wooden front doors barred from the inside by the party in S39 [S37, S39].
+- **Lady Meredith's Crypt** — Beneath the Hallowbrand Family Chapel at Rasolantar. Resting place of Lady Meredith Hallowbrand, who is buried wearing the Shard of Xeluan as a pendant. Target for the party; Lord Hallowbrand is personally financing an expedition to retrieve the Shard [S37].
+  - **Antechamber (S39)** — Where the Captain's bandit squad was camped. Three ornate stone pillars (left: snake; middle: moth; right: bear-that-looks-elephant-ish), "multiple tons of stone." A portcullis at the far end on a chain operable from either side. Looted of camp gear + a letter + a charcoal rubbing + 32 gp / 46 sp.
+  - **Bridge chamber (S39)** — Beyond the portcullis. Audible running water below, bridge, dust undisturbed.
+  - **Webbed chamber (S39)** — Cobwebs floor to ceiling, musty, a desiccated goat and an unreached humanoid body deeper in. Three giant spiders dropped from the ceiling — two killed, one fled up through a ceiling hole and is loose somewhere above.
 
-- **Raslantar** — Hamlet by the Hallowbrand Family Chapel; the party's final waypoint before the chapel itself. Named only in the S38 recap ⚠️ spelling [S38].
+- **Rasolantar** — Hamlet near Waterdeep (DM: "medieval suburb," reachable from Waterdeep before sunset) where the Hallowbrand Family Chapel sits. **This is the DM's canonical spelling as used in S39; my S38 "Raslantar" is corrected to Rasolantar** [S38–S39].
 - **The scarecrow farmer's farmhouse** — Farmstead on the outskirts of Amphail. Stone-wall-bordered hayfield full of (normally dormant) scarecrows animated by a passing hag's charm, keyed to red braided-string bracelets on the gate. Family of five + hayloft above a stable [S38].

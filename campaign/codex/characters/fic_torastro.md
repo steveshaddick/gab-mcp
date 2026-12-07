@@ -64,3 +64,12 @@
 - Asked Red Larch locals about horse trainers and was pointed to **Amphail** as THE place to upgrade / train Shadow Strider — the town supplies the Waterdeep country estates.
 - Paid an extra 1 sp at the Swinging Sword to get his roast chicken + beef grilled wrap-style ("breakfast burrito").
 - Ended the session with **inspiration** from the farmer's hayloft stay.
+
+
+## Session 39
+- Rode Shadow Strider at the head of the column to the chapel [S39].
+- Brokered the roadside tombstone-mason deal with Tordrug (10 gp, widow rides shotgun, stone returned).
+- Uncanny-Dodged the Bandit Captain's thrown dagger (3 dmg).
+- Fire Bolt crisped a bandit's face-mask off ("How do you like that, COVID?") and later torched a giant spider to a stinking heap.
+- **Carries the charcoal rubbing of the thorn-slab carving** ("Warren Thorne releases the stare" ⚠️).
+- Picked up 1 Potion of Healing from the bandit camp; +2 gp (road split).

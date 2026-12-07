@@ -72,3 +72,9 @@
 - Took heavy damage from both Lucrota (one crit) during the ambush; **benefited from Haste** (Hairy). Used **Dodge + spider climb** on the scarecrow-farm wall. **Recognized the Lucrotas from childhood stories** as voice-mimicking bait predators.
 - Chatted up a Red Larch rock gnome tinkerer at the Swinging Sword; showed him **Elix's dented steam regulator**. Gnome admired the workmanship, flagged it as **foreign-sourced**, said real replacement gears have to come from **Waterdeep**. Compliments on the invisible hat ("virile"). Parted as friends.
 - Ended the session with **inspiration**.
+
+
+## Session 39
+- **Eye Stone of Subtle Sight did not chime** on the chapel exterior — no magic trap [S39]. Kicked a loose stone on the descent and alerted the bandit camp below.
+- Failed a grapple on a bandit; killed two bandits unarmed; on his next turn, placed a knocked-out tooth back in a dying bandit's mouth as a bonus action and recited his absolution prayer ("death is not the absence of life, but the presence of the afterlife").
+- In the webbed chamber: threw **Alchemist's Fire** (missed; lit a web patch); took a spider bite (10 + 6 poison, failed Con save); killed the singed spider with a monk strike through its face; chugged a **2d4+2 Potion of Healing** (rolled 5).
