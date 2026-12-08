@@ -82,3 +82,13 @@ Disguise Self, Message (with copper wire), Mage Hand, Magic Missile. Carries the
 - Multiple **Mage Hand** bracelet-pulls in the hayfield (DM required a d6 roll each; a 2 jammed him once).
 - ⚠️ **Mabel is Sister Halda's mother** per the DM's S38 recap. Hairy doesn't yet know that the friend who gave him free granite is the mother of the holy warrior they've stripped twice.
 - Ended the session with **inspiration**.
+
+
+## Session 39
+- Stealth on the chapel approach; spotted the worn-smooth thorn on the stone slab and pressed it, revealing the stair down [S39].
+- Cast **Mage Armor** (AC 16).
+- **Dominant combat turn:** cast **Slow** on a 40-ft cube — **all five bandits + the Captain failed the Wis save** (-2 AC, halved speed, no reactions, one attack).
+- Took 16 (crossbow crit) + ~6 (thrown dagger), saved concentration. Hit the Captain with **wand-powered 3rd-level Magic Missile** (15 dmg). Finished the Captain with two **Chill Touches** — one bonus-actioned via 2 sorcery points.
+- Cast **Flame Blade** in the webbed chamber; cut free of a spider's web restraint (24 dmg to the web; fire-vulnerable); ran 30 ft out, then **Misty Stepped** through the portcullis to safety.
+- Mage-Hand-opened the portcullis both ways.
+- **BIG BACKSTORY BEAT:** The surrendered bandit confirmed Hallowbrand is funding a **glowing blue drug made from bugbears** — **gestured at Hairy** when describing the source. This is almost certainly why his tribe was slaughtered. ⚠️ Hairy has not yet connected this out loud at the table.

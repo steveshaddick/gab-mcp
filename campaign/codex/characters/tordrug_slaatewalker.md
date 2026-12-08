@@ -72,3 +72,10 @@ Fire Bolt, disguise/illusion magic. Shares the Wand of Magic Missiles with Hairy
 - Pioneered the **Mage Hand bracelet-removal trick** that pops the hag's scarecrow animation. Wore a red bracelet himself briefly with no ill effect. ⚠️ Carries at least one red bracelet (unclear if returned).
 - Burned the two Lucrota corpses on a pyre (they stank worse burning).
 - Ended the session with **inspiration**.
+
+
+## Session 39
+- Investigation on the chapel approach: no souls, doors standing open, one fresh set of muddy boot tracks [S39].
+- Cast **Mage Armor**; stacked a **3rd-level Magic Missile** on the Bandit Captain for 16 dmg.
+- Cast **Invisibility** inside the webbed chamber, re-opened the portcullis from the inside (realized the chain works both ways), broke invisibility by landing a 17-dmg Fire Bolt on a giant spider.
+- **Lore reveal:** when he was younger he fought an orc matching the incoming shaman's description — the same orc killed **a whole school of wizards** [S39]. Group may not want to be in the open when he arrives. First major chunk of Tordrug backstory tied to the present.

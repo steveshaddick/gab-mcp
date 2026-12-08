@@ -1,6 +1,6 @@
 # NPCs
 
-> Living file. Updated through **Session 38** (Sessions 13 and 25 have no transcript). Session references in brackets, e.g. [S7].
+> Living file. Updated through **Session 39** (Sessions 13 and 25 have no transcript). Session references in brackets, e.g. [S7].
 > Spellings follow the DM where known; transcript mishearings noted with *(sp?)*.
 > Status: 🟢 alive / friendly · 🟡 neutral or unknown · 🔴 hostile · ⚫ dead
 
@@ -165,7 +165,7 @@
 
 **Fragment of Krokilmar** ⚫ — Destroyed beneath the Delphi mansion [S11]. Krokilmar itself is still out there.
 
-**Duke (formerly Lord) Hallowbrand** 🔴 — Human noble. Years ago he waged a war to "cleanse the wilds" of greenskins and bugbears, then turned the Wilds into **Hallowbrand Province** in the north [S15–S16, S18]. Tied to Hairy's backstory (humans killed his family).
+**Duke (formerly Lord) Hallowbrand** 🔴 — Human noble. Years ago he waged a war to "cleanse the wilds" of greenskins and bugbears, then turned the Wilds into **Hallowbrand Province** in the north [S15–S16, S18]. Tied to Hairy's backstory (humans killed his family). **S39 reveal:** he is funding and growing rich on a **glowing blue drug made from bugbears**, and is personally "indulging" an orc shaman to collaborate on recovering the Shard of Xeluan from his own grandmother's crypt — all confirmed by a captured letter and a bandit prisoner who gestured at Hairy when describing the drug source. The wilds he "tamed" were burned for miles ("you could smell those fires for miles"). This almost certainly explains why Hairy's family was slaughtered: his tribe was raw material for the drug trade.
 
 
 ## The Shard of Xeluan arc (added S37)
@@ -192,6 +192,21 @@
 **The hag of the Long Road** 🔴 — Unnamed and unseen; wove the red-bracelet-keyed scarecrow enchantment in exchange for a meal the farmer gave her [S38]. Possibly roaming and trading charms along the Long Road for food.
 
 **The funeral-rehearsal matron** 🟡 — Unnamed elderly dying woman directing her own funeral rehearsal on the road out of Westbridge; smacked her front-left pallbearer son with the funeral flowers after PQNine told him he couldn't truly mourn while she was alive [S38].
+
+
+## Hallowbrand Crypt (added S39)
+
+**The Bandit Captain (unnamed)** ⚫ — Cleaner than his crew, studded leather, scimitar + dagger. Hired by Lord "Halibrand" (per the captured letter — see DM spelling drift) to guard the Hallowbrand Family Crypt until the orc shaman arrived. Carried the Halibrand instructions letter and the charcoal rubbing of the thorn lever. Killed by stacked 3rd-level Magic Missiles + Chill Touches [S39].
+
+**Five Hallowbrand hirelings (unnamed)** ⚫ — All killed in the antechamber combat; Hairy's 40-ft Slow caught the whole cube [S39].
+
+**The surrendered bandit (unnamed)** 🟡 — Self-described Waterdeep homeless failed beggar the Captain roped in; after the fight he dropped his weapons and wept. Party tied his hands behind his back and left him alive and unarmed in a corner [S39]. Source of the bugbear-drug reveal. ⚠️ He is alive in the crypt when Hallowbrand's expedition and/or the orc shaman arrive.
+
+**The orc shaman (unnamed, offstage)** 🔴 ⚠️ — Red-jeweled staff, "person of consequence," expected at the chapel within a couple days [S39]. Hallowbrand's letter says to indulge him until business is concluded. **Tordrug recognizes the description from his own youth** — the same orc killed a whole school of wizards. Not yet seen.
+
+**The tombstone mason / grave robber (unnamed)** 🟡 — Overweight, nervous human caught stealing older graves from a nearby village for hire; paid 10 gp and sent back to the village with the widow guarding her husband's stone [S39]. One-off.
+
+**The grieving widow (unnamed)** 🟡 — Small-village woman who visits her husband's grave every morning, caught the robber and refused to budge until justice was done [S39]. One-off.
 
 ## Minor / one-offs
 

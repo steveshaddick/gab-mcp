@@ -1,6 +1,6 @@
 # Loot & Inventory
 
-> Living file. Updated through **Session 38** (Sessions 13 and 25 have no transcript). "Holder" = who has it now, as best the transcripts show.
+> Living file. Updated through **Session 39** (Sessions 13 and 25 have no transcript). "Holder" = who has it now, as best the transcripts show.
 > ⚠️ = holder or status uncertain; confirm at the table.
 
 ## Magic & significant items
@@ -47,6 +47,11 @@
 | Tipsy Tankard pewter mug #2 (hat-and-apple stamp) | PQNine | Tipsy Tankard, Tribor-area hamlet [S37] | 1 gp replacement for the one buried with Elix. |
 | 6" granite cube | Hairy (Bag of Holding) | Gift from Mabel "Axles" Thorne, Westbridge [S38] | She gifted it free, called Hairy a friend, offered to name-drop him in Amphail. Hairy still can't remember what he wanted it for. |
 | Red braided-string bracelet (hag-enchantment keyed) | ⚠️ unclear (Tordrug kept at least one in play) | Amphail scarecrow farmer's gate [S38] | Scarecrows refuse to attack anyone wearing one. Removing it from a scarecrow instantly deactivates that scarecrow. |
+| Letter from "Lord Halibrand" | Party | Bandit Captain, Hallowbrand Crypt antechamber [S39] | DM-spelled "Halibrand" (drift from PR #11 canonical Hallowbrand). Orders the Captain to recover a pendant from Lady Meredith's coffin; warns an orc shaman with a red-jeweled staff is arriving and should be indulged "until business is concluded." Proof of the Hallowbrand / orc / Shard conspiracy. |
+| Charcoal rubbing of the thorn-slab carving | Fic | Bandit Captain, Hallowbrand Crypt antechamber [S39] | Inscribed "Warren Thorne releases the stare" ⚠️ — the DM's speech-to-text; probably "Worn Thorn releases the stair." Instructions for the thumb-lever that opens the stair-down slab in the chapel. |
+| Padded wooden box, pendant-sized | Party | Bandit camp [S39] | Empty. Presumably for the Shard once it's recovered. |
+| Bandit camp gear | Party (unallocated) | Hallowbrand Crypt antechamber [S39] | 7 scimitars; 6 light crossbows + 60 bolts; 6 leather armors; Captain's studded leather + scimitar + spare dagger; 3 tents; 7 bedrolls; food for 7×4 days; small keg of ale; 2 shovels; pickaxe; crowbar; 50 ft rope; 6 torches. |
+| 2× Potion of Healing | Baron (1), Fic (1) | Bandit camp [S39] | Standard 2d4+2 potions. PQNine already drank one during the spider fight. |
 
 ## Gone / no longer ours
 
@@ -117,3 +122,6 @@
 | S38 | Mabel gifted the granite cube free — the 8 gp Hairy planned to overpay is NOT paid | Westbridge, morning of travel day 1 |
 | S38 | Baron −2 gp 5 sp | All five rooms at the Swinging Sword, Red Larch |
 | S38 | Fic −1 sp | Grill-upgrade on roast chicken/beef ("breakfast burrito") |
+| S39 | +10 gp (split 2 gp each) | Road payment from the tombstone mason/grave robber |
+| S39 | +32 gp, 46 sp (pending split) | Bandit camp in the Hallowbrand Crypt antechamber |
+| S39 | +2× Potion of Healing (Baron, Fic) · +letter + rubbing + pendant box + camp gear (see above) | Bandit camp |

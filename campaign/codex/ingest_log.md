@@ -2,6 +2,28 @@
 
 One entry per ingest: what changed in the codex. Newest first.
 
+## 2026-12-07 — Session 39
+
+- **Added:** `summaries/Session_039_20261201.md`.
+- **Normalizer:** no changes; S39 clean (1,293 lines, longest line 903 chars).
+- **Big reveals this session:**
+  1. **Lord Hallowbrand is funding a glowing blue drug made from bugbears.** The prisoner gestured at Hairy. This almost certainly explains why Hallowbrand burned Hairy's family's wilds - Hairy's tribe was raw material for the drug trade. Added as a new open thread and folded into Hallowbrand's NPC entry.
+  2. **Captured letter from "Lord Halibrand"** (DM-spelled) confirms the pendant is in Lady Meredith's coffin and that an orc shaman with a red-jeweled staff is incoming to collaborate on the Shard.
+  3. **Tordrug recognizes the incoming orc shaman from his own youth** - the same orc killed a whole school of wizards.
+  4. **The chapel is at Rasolantar** (DM's canonical spelling) - my S38 "Raslantar" is corrected to Rasolantar in `locations.md` and `glossary.md`.
+- **NPCs added:** the Bandit Captain; five Hallowbrand hirelings; the surrendered bandit (tied + weeping in the crypt corner; alive when Hallowbrand's expedition / the orc arrive); the incoming orc shaman (offstage); the tombstone mason and grieving widow (one-offs).
+- **NPCs updated:** **Duke Hallowbrand** - major entry rewrite adding the bugbear-drug reveal and tying it to Hairy's backstory.
+- **Loot:** +10 gp (road, 2 gp each); +32 gp 46 sp (bandit camp, pending split); 2x Potion of Healing (Baron, Fic); the **Halibrand letter**; the **charcoal rubbing** inscribed "Warren Thorne releases the stare"; empty pendant-sized padded box; full bandit camp gear (7 scimitars, 6 light crossbows + 60 bolts, 6 leather armors, Captain's studded leather + scimitar + spare dagger, tents, bedrolls, 4-day food x 7, keg of ale, shovels, pickaxe, crowbar, 50 ft rope, 6 torches).
+- **Locations added / expanded:** **Rasolantar** (correcting S38's Raslantar); the **Hallowbrand Family Chapel** interior (sanctuary + thorn-carved slab + barred doors); the **Hallowbrand Family Crypt** antechamber (3 pillars + portcullis), the Bridge chamber (water below), the Webbed chamber (desiccated goat, unreached humanoid body); a small village graveyard 1/2 mile off the Long Road (one-off).
+- **Threads opened:** "Warren Thorne releases the stare" riddle; the three animal-carved pillars (snake / moth / bear); the orc shaman with the red-jeweled staff; the **blue bugbear drug** (Hairy-specific); the third surviving giant spider loose above; the unreached humanoid body in the webs; the tied-up surrendered bandit; the barred chapel doors as a timing pressure; ongoing DM spelling drift (now extended with S39 observations).
+- **Threads advanced:** the **Shard of Xeluan arc** moved from "race Hallowbrand there" to "we're inside the crypt, beat the guard squad, got the letter proving the plan, one spider still loose, the actual tomb still ahead and the orc + Hallowbrand expedition a couple days out."
+- **Threads closed / moved to Resolved:** none this session - Hallowbrand himself is not yet confronted.
+- **Needs confirmation / table items:**
+  - **"Warren Thorne releases the stare"** - DM's rendering of the inscription; probably "Worn Thorn releases the stair".
+  - **DM continues to drift** on Hallowbrand (said "Halibrand" throughout, including inside the captured letter). Archive still uses the PR #11 canonical.
+  - Whether the padded wooden box is for the Shard itself or something else.
+  - What the orc shaman's actual name and faction are, and whether he knows the party is in the crypt.
+
 ## 2026-11-18 — Session 38
 
 - **Added:** `summaries/Session_038_20261118.md`.
